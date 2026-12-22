@@ -24,3 +24,14 @@ The lab runs offline in English and Greek. You can export the samples to CSV and
 - **Software** · Java, JavaFX, Maven and C on Linux
 
 If a result looks wrong, [open an issue](https://github.com/Oiko06/SignalLab/issues) with your settings and the result you expected.
+
+
+## Measurement and energy tools
+
+[CalibrateFit](https://oiko06.github.io/CalibrateFit/) · [Source](https://github.com/Oiko06/CalibrateFit)
+
+Paste paired measurements or load a CSV. Fit a straight line, inspect residuals and estimate an unknown input from a sensor reading.
+
+[WattLedger](https://oiko06.github.io/WattLedger/) · [Source](https://github.com/Oiko06/WattLedger)
+
+Compare flat and time-of-use electricity rates with your own appliance data. Estimate how long an efficiency upgrade takes to pay for itself. Both apps run locally in English and export CSV.
