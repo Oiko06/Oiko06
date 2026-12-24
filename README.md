@@ -1,37 +1,30 @@
 # Konstantinos Oikonomou
 
-I study Electrical and Computer Engineering at the University of the Peloponnese in Greece. I like building small experiments that make it easier to check a prediction against a measurement.
+I study Electrical and Computer Engineering at the University of the Peloponnese in Greece. I build small tools for experiments I can repeat with my own measurements.
 
-## Student tools
+**[Engineering portfolio · Try four interactive demos](https://oiko06.github.io/)**
 
-[Η μέρα μου](https://oiko06.github.io/OS-Viz/daily.html) · [CPU lab](https://oiko06.github.io/OS-Viz/) · [Source](https://github.com/Oiko06/OS-Viz)
+| Project | Try it | Source and feedback |
+| --- | --- | --- |
+| [SignalLab](https://oiko06.github.io/SignalLab/) | Compare FFT windows or measure QPSK bit errors with 95% Wilson intervals. | [Code](https://github.com/Oiko06/SignalLab) · [Issues](https://github.com/Oiko06/SignalLab/issues) |
+| [CalibrateFit](https://oiko06.github.io/CalibrateFit/) | Fit a sensor calibration line and inspect residuals. Import decimal-comma CSV files. | [Code](https://github.com/Oiko06/CalibrateFit) · [Issues](https://github.com/Oiko06/CalibrateFit/issues) |
+| [WattLedger](https://oiko06.github.io/WattLedger/) | Compare two electricity tariffs and save your equipment settings in a local JSON file. | [Code](https://github.com/Oiko06/WattLedger) · [Issues](https://github.com/Oiko06/WattLedger/issues) |
+| [OS-Viz](https://oiko06.github.io/OS-Viz/) | Step through four CPU scheduling policies. The companion planner also exports maintenance dates. | [Code](https://github.com/Oiko06/OS-Viz) · [Issues](https://github.com/Oiko06/OS-Viz/issues) |
 
-The Greek planner turns deadlines into a seven-day study schedule. It also calculates exam targets and splits shared bills. Entries stay in the browser, with optional JSON backups.
+[Η μέρα μου](https://oiko06.github.io/OS-Viz/daily.html) is a Greek student planner for deadlines, exam targets and shared expenses. [Car maintenance](https://oiko06.github.io/OS-Viz/daily.html#car) exports dated reminders to a calendar file.
 
-The scheduling lab demonstrates how the same workload behaves under FCFS, SJF, SRTF and Round Robin. Step through the Gantt chart in Greek or English.
+## Two experiments to reproduce
 
-## SignalLab
+[![SignalLab waveform and FFT](https://raw.githubusercontent.com/Oiko06/SignalLab/main/fft.png)](https://oiko06.github.io/SignalLab/)
 
-[Try the lab](https://oiko06.github.io/SignalLab/) · [Read the source](https://github.com/Oiko06/SignalLab)
+**SignalLab** · With noise at zero, compare 64 Hz and 960 Hz at a sampling rate of 1,024 Hz. Then try 64.5 Hz and switch to Hann to see the effect on nearby bins.
 
-Why does a 960 Hz tone show up at 64 Hz? Set the noise to zero, move the frequency slider and compare the two spectra. Switch to QPSK to see how noise changes the constellation and the number of bit errors.
+[![OS-Viz CPU timeline](https://raw.githubusercontent.com/Oiko06/OS-Viz/main/scheduling.png)](https://oiko06.github.io/OS-Viz/)
 
-The lab runs offline in English and Greek. You can export the samples to CSV and check the FFT in GNU Octave or MATLAB.
+**OS-Viz** · Run the same workload with FCFS and Round Robin. Compare first response times before changing the time slice.
 
 ## Tools I use
 
-- **Signals and communications** · GNU Radio, GNU Octave and MATLAB
-- **Software** · Java, JavaFX, Maven and C on Linux
+GNU Radio, GNU Octave, MATLAB, Java, JavaFX, Maven and C on Linux.
 
-If a result looks wrong, [open an issue](https://github.com/Oiko06/SignalLab/issues) with your settings and the result you expected.
-
-
-## Measurement and energy tools
-
-[CalibrateFit](https://oiko06.github.io/CalibrateFit/) · [Source](https://github.com/Oiko06/CalibrateFit)
-
-Paste paired measurements or load a CSV. Fit a straight line, inspect residuals and estimate an unknown input from a sensor reading.
-
-[WattLedger](https://oiko06.github.io/WattLedger/) · [Source](https://github.com/Oiko06/WattLedger)
-
-Compare flat and time-of-use electricity rates with your own appliance data. Estimate how long an efficiency upgrade takes to pay for itself. Both apps run locally in English and export CSV.
+[Contributing and reporting issues](https://github.com/Oiko06/oiko06.github.io#contributing)
